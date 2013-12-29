@@ -38,14 +38,11 @@ debugInfo: false
 debugInfo: true
 ```
 
-###host - (default: null)
+###host - (default: null - auto detected)
+Browser-sync will choose an external IP to use for serving the files it needs. This will allow it to work on any device connected to your wifi network & is about 90% accurate. If it chooses the wrong one for you & you know which one it should use - plug it in here. (otherwise leave this set to null for auto-detect)
 ```
-// Leave this set as null & browser-sync will try to figure out the correct IP to use. (about 90% accurate)
-host: null
-
 // Override host detection if you know the correct IP to use
 host: "192.168.1.1"
-
 ```
 
 ###ghostMode - (default: { links: true, forms: true, scroll: true} )

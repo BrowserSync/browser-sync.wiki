@@ -8,7 +8,7 @@ This will create a **bs-config.js** file that has some default settings, as well
 
 ```
 browser-sync
-``` 
+```
 
 ##Options
 
@@ -138,6 +138,21 @@ some workflows (like this one: http://www.youtube.com/watch?v=4r6yhimSmZg) may w
 // Don't append timestamps to injected files
 timestamps: false
 ```
+
+###fileTimeout - (default: 1000)
+If you're using a pre-processor (like SASS) & you find that the file watching is erratic, you can increase the amount of time to wait after a file changed here. (only change this if you experience a problem, it will probably work just fine)
+
+```
+fileTimeout: 4000 // wait 4 seconds while SASS compiles
+```
+
+###scrollThrottle - (default: 0)
+If you experience any problems with the scroll sync, you can throttle how quickly the events are sent. (0-200 works best)
+
+```
+scrollThrottle: 100 // only send scroll events every 100 milliseconds
+```
+
 
 ###notify - (default: true)
 Browser-sync will flash a quick message in all connected browsers to confirm that CSS injection has taken place (useful when you're not sure whether the injection worked, or whether your CSS didn't make a difference)

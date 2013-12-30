@@ -49,6 +49,7 @@ host: "192.168.1.1"
 ```
 // Here you can disable/enable each feature individually
 ghostMode: {
+    clicks: true,
     links: true,
     forms: true,
     scroll: false

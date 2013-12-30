@@ -45,7 +45,7 @@ Browser-sync will choose an external IP to use for serving the files it needs. T
 host: "192.168.1.1"
 ```
 
-###ghostMode - (default: { links: true, forms: true, scroll: true} )
+###ghostMode - (default: { clicks: true, links: true, forms: true, scroll: true} )
 ```
 // Here you can disable/enable each feature individually
 ghostMode: {
@@ -65,19 +65,19 @@ NOTE: `"localhost"` not supported here, try to use something else like `"0.0.0.0
 ```
 // use your existing vhost setup
 proxy: {
-	host: "local.dev"
+    host: "local.dev"
 }
 
 // use your existing vhost setup with a specific port
 proxy: {
-	host: "local.dev",
-	port: 8001
+    host: "local.dev",
+    port: 8001
 }
 
 // use an IP-based host (like the built-in php server for example)
 proxy: {
-	host: "192.168.0.4",
-	port: 8001
+    host: "192.168.0.4",
+    port: 8001
 }
 
 ```

@@ -28,6 +28,22 @@ files: "app/css/*.css"
 files: ["app/css/*.css", "app/**.*.html"]
 ```
 
+###exclude - (default: false)
+
+```
+// exclude a single file from being watched
+exclude: "app/css/style.min.css"
+
+// exclude multiple files from being watched
+exclude: ["app/css/style.min.css", "app/css/ie.min.css"]
+
+// exclude entire directory (includes all sub-directories)
+exclude: "app/css/dist"
+
+// exclude multiple directories
+files: ["app/css/dist", "app/img/dist"]
+```
+
 ###debugInfo - (default: true)
 
 ```

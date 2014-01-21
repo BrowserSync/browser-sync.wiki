@@ -1,6 +1,6 @@
-Whilst the preferred way to use browser-sync is via a config-file, there may be times when you'd just like to use browser-sync directly from the command-line with no config required.
+Whilst the preferred way to use BrowserSync is via a config-file, there may be times when you'd just like to  use it directly from the command-line with no config required.
 
-Once you have installed Browser-Sync globally, you can move into any directory and use the following commands: 
+Once you have installed BrowserSync globally, you can move into any directory and use the following commands: 
 
 ###Watching files
 

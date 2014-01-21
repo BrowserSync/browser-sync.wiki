@@ -29,6 +29,7 @@ files: ["app/css/*.css", "app/**.*.html"]
 ```
 
 ###exclude - (default: false)
+All files are excluded by default anyway so it's better to be specific with your `files` option above *instead* of using this. But if you must, you can exclude certain directories/files here.
 
 ```
 // exclude a single file from being watched

@@ -19,9 +19,11 @@ All screencasts are < 3 minutes each. If you would like a particular topic cover
 ## BrowserSync + Grunt
 
 Grunt + Jekyll + Sass
+
 1. [Browser-Sync + Jekyll + SASS Part: 1 - Example](http://quick.as/3v0sop3)
 2. [Browser-Sync + Jekyll + SASS Part: 2 - Configuration](http://quick.as/5g9c1jx)
 3. [Browser-Sync + Jekyll + SASS Part: 3 - Alternative Workflow](http://quick.as/ogrclvd)
 
 Grunt + CabinJS
+
 1. [Browser-Sync + CabinJS](http://quick.as/qq9cnl1) 

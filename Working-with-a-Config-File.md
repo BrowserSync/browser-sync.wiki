@@ -42,7 +42,7 @@ exclude: ["app/css/style.min.css", "app/css/ie.min.css"]
 exclude: "app/css/dist"
 
 // exclude multiple directories
-files: ["app/css/dist", "app/img/dist"]
+exclude: ["app/css/dist", "app/img/dist"]
 ```
 
 ###injectChanges - (default: true)

@@ -45,6 +45,18 @@ exclude: "app/css/dist"
 files: ["app/css/dist", "app/img/dist"]
 ```
 
+###injectChanges - (default: true)
+Browser Sync will attempt to inject changes where possible (such as CSS, Images).
+If your situation requires a full page reload instead, change this to false.
+
+```
+// Inject CSS changes
+injectChanges: true,
+
+// Don't try to inject, just do a page refresh
+injectChanges: false,
+```
+
 ###debugInfo - (default: true)
 
 ```

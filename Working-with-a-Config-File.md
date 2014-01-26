@@ -1,12 +1,12 @@
 To create a config file, move into your project directory (the root folder of your website) and run:
 
-```
+```shell
 browser-sync init
 ```
 
 This will create a **bs-config.js** file that has some default settings, as well as some comments/guidelines. We'll look at all the options in detail shortly, but just so you know, you can now simply run:
 
-```
+```shell
 browser-sync
 ```
 
@@ -14,7 +14,7 @@ browser-sync
 
 ###files - (default: null)
 
-```
+```js
 // single file
 files: "app/css/style.css"
 
@@ -31,7 +31,7 @@ files: ["app/css/*.css", "app/**.*.html"]
 ###exclude - (default: false)
 All files are excluded by default anyway so it's better to be specific with your `files` option above *instead* of using this. But if you must, you can exclude certain directories/files here.
 
-```
+```js
 // exclude a single file from being watched
 exclude: "app/css/style.min.css"
 
@@ -49,7 +49,7 @@ exclude: ["app/css/dist", "app/img/dist"]
 Browser Sync will attempt to inject changes where possible (such as CSS, Images).
 If your situation requires a full page reload instead, change this to false.
 
-```
+```js
 // Inject CSS changes
 injectChanges: true,
 
@@ -59,7 +59,7 @@ injectChanges: false,
 
 ###debugInfo - (default: true)
 
-```
+```js
 // Don't fill my terminal with info
 debugInfo: false
 
@@ -69,13 +69,13 @@ debugInfo: true
 
 ###host - (default: null - auto detected)
 Browser-sync will choose an external IP to use for serving the files it needs. This will allow it to work on any device connected to your wifi network & is about 90% accurate. If it chooses the wrong one for you & you know which one it should use - plug it in here. (otherwise leave this set to null for auto-detect)
-```
+```js
 // Override host detection if you know the correct IP to use
 host: "192.168.1.1"
 ```
 
 ###ghostMode - (default: { clicks: true, links: true, forms: true, scroll: true} )
-```
+```js
 // Here you can disable/enable each feature individually
 ghostMode: {
     clicks: true,
@@ -91,7 +91,7 @@ ghostMode: false
 ###proxy - (default: null)
 NOTE: `"localhost"` not supported here, try to use something else like `"0.0.0.0"` instead if you need to.
 
-```
+```js
 // use your existing vhost setup
 proxy: {
     host: "local.dev"
@@ -116,7 +116,7 @@ Server should only be used for static HTML, CSS & JS files. It should NOT be use
 
 **NOTE:** *If you are using a VPS or another managed hosting solution, use this option to mirror your content from a live server to the node server (what browser-sync uses). Set the `host` option to the domain you are mirroring. If you have a site at http://www.site.com then you set server to `baseDir: "./", index: "index.html"` and host to `site.com`.*
 
-```
+```js
 // Serve files from the app directory
 server: {
     baseDir: "app"
@@ -137,7 +137,7 @@ server: {
 ###ports - (default: null)
 Browser-sync will detect up to 3 available ports to use within a fixed range. You can override this if you need to.
 
-```
+```js
 // only use ports within a certain range
 ports: {
     min: 3000,
@@ -151,7 +151,7 @@ ports: {
 ```
 
 ###open - (default: true) - when used with server
-```
+```js
 // Launch a browser window at the correct location
 open: true
 
@@ -163,7 +163,7 @@ open: false
 Browser-sync appends a timestamp to injected files to ensure the browser reloads the latest version,
 some workflows (like this one: http://www.youtube.com/watch?v=4r6yhimSmZg) may work better without it though.
 
-```
+```js
 // Don't append timestamps to injected files
 timestamps: false
 ```
@@ -171,14 +171,14 @@ timestamps: false
 ###fileTimeout - (default: 1000)
 If you're using a pre-processor (like SASS) & you find that the file watching is erratic, you can increase the amount of time to wait after a file changed here. (only change this if you experience a problem, it will probably work just fine)
 
-```
+```js
 fileTimeout: 4000 // wait 4 seconds while SASS compiles
 ```
 
 ###scrollThrottle - (default: 0)
 If you experience any problems with the scroll sync, you can throttle how quickly the events are sent. (0-200 works best)
 
-```
+```js
 scrollThrottle: 100 // only send scroll events every 100 milliseconds
 ```
 
@@ -186,7 +186,7 @@ scrollThrottle: 100 // only send scroll events every 100 milliseconds
 ###notify - (default: true)
 Browser-sync will flash a quick message in all connected browsers to confirm that CSS injection has taken place (useful when you're not sure whether the injection worked, or whether your CSS didn't make a difference)
 
-```
+```js
 // Tell me when a CSS file was injected
 notify: true
 

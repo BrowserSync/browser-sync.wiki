@@ -12,7 +12,10 @@ browser-sync
 
 ##Options
 
-###files - (default: null)
+###files
+Type: `String | Array`
+
+Default: null
 
 ```js
 // single file

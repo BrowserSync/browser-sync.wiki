@@ -14,7 +14,6 @@ Now use it within your project.
 
 ```js
 var browserSync = require('browser-sync');
-
 ```
 
 ##API
@@ -34,7 +33,6 @@ browserSync.init('**/*.css');
 
 // Multiple patterns as array
 browserSync.init(['**/*.css', '*.html']);
-
 ```
 
 ####options
@@ -54,7 +52,6 @@ browserSync.init(['css/*.css'], {
 		baseDir: './'
 	}
 });
-
 ```
 
 **Proxy**
@@ -67,5 +64,4 @@ browserSync.init(['css/*.css'], {
 		port: '8000'
 	}
 });
-
 ```

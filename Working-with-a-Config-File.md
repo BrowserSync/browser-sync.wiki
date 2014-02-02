@@ -6,7 +6,7 @@ browser-sync init
 
 This will create a **bs-config.js** file that has some default settings, as well as some comments/guidelines. We'll look at all the options in detail shortly, but just so you know, you can now simply run:
 
-```shell
+```bash
 browser-sync
 ```
 
@@ -31,7 +31,11 @@ files: "app/css/*.css"
 files: ["app/css/*.css", "app/**.*.html"]
 ```
 
-###exclude - (default: false)
+###exclude
+
+* Type: `Array`
+* Default: `null`
+
 All files are excluded by default anyway so it's better to be specific with your `files` option above *instead* of using this. But if you must, you can exclude certain directories/files here.
 
 ```js

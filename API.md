@@ -43,7 +43,7 @@ Type: `Object`
 
 Default: `null`
 
-There's a [full list of available options](https://github.com/shakyShane/browser-sync/wiki/Options) on the module's repo, but below are just a few common use-cases to get you started.
+There's a [full list of available options here](https://github.com/shakyShane/browser-sync/wiki/Options), but below are just a few common use-cases to get you started.
 
 **Static server**
 

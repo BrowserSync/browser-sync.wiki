@@ -1,5 +1,3 @@
-##Options
-
 ###files
 * Type: `String | Array`
 * Default: null

@@ -160,6 +160,19 @@ open: true
 open: false
 ```
 
+###excludedFileTypes
+
+Type: `Array`
+
+Default: https://github.com/shakyShane/browser-sync/blob/master/lib/index.js#L31
+
+If you experience problems loading files with BrowserSync, you may add file extensions to the 'exclude' list - which means BrowserSync will not attempt to modify them & just serve them normally. (useful if you have a file-type that is not in the default list above)
+
+```js
+// Allow extra file-types to be used with BrowserSync
+excludedFileTypes: ["mp2"]
+```
+
 ###timestamps - (default: true)
 Browser-sync appends a timestamp to injected files to ensure the browser reloads the latest version,
 some workflows (like this one: http://www.youtube.com/watch?v=4r6yhimSmZg) may work better without it though.

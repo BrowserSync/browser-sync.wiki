@@ -1,3 +1,7 @@
+These are all the available options that can be used with BrowserSync's `bs-config.js` file,
+the [GruntJS Plugin](https://github.com/shakyShane/grunt-browser-sync), or through the
+[API](https://github.com/shakyShane/browser-sync/wiki/API) for things like [Gulp](https://github.com/shakyShane/gulp-browser-sync)
+
 ###files
 * Type: `String | Array`
 * Default: null

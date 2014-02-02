@@ -10,7 +10,7 @@ browser-sync init
 ```
 
 ###Step 2
-Now you can open up the new config file & configure BrowserSync using the [options](https://github.com/shakyShane/browser-sync/wiki/options)
+Configure [options](https://github.com/shakyShane/browser-sync/wiki/options)
 
 ### Step 3
 With all the configuration options set, you're ready to run this command (in the same dir as the `bs-config.js` file)

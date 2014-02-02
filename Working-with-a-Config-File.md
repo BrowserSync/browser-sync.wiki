@@ -117,8 +117,6 @@ proxy: {
 ###server - (default: null)
 Server should only be used for static HTML, CSS & JS files. It should NOT be used if you have an existing PHP, Wordpress, Rails setup. That's what the proxy above is for.
 
-**NOTE:** *If you are using a VPS or another managed hosting solution, use this option to mirror your content from a live server to the node server (what browser-sync uses). Set the `host` option to the domain you are mirroring. If you have a site at http://www.site.com then you set server to `baseDir: "./", index: "index.html"` and host to `site.com`.*
-
 ```js
 // Serve files from the app directory
 server: {

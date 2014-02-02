@@ -16,6 +16,9 @@ browser-sync
 * Type: `String | Array`
 * Default: null
 
+BrowserSync can watch your files as you work. Changes you make will either be injected into the page (CSS & images) or will
+cause all browsers to do a full-page refresh instead.
+
 ```js
 // single file
 files: "app/css/style.css"
@@ -83,7 +86,7 @@ proxy: {
 ###server
 * Type: `Object`
 * **Required** property: `baseDir`
-* **Optional** Property: `index` (defaults to `"index.html"`)
+* **Optional** property: `index` (defaults to `"index.html"`)
 
 Server should only be used for static HTML, CSS & JS files. It should NOT be used if you have an existing PHP, Wordpress, Rails setup. That's what the proxy above is for.
 

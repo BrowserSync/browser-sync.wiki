@@ -20,7 +20,7 @@ files: ["app/css/style.css", "app/css/ie.css"]
 files: "app/css/*.css"
 
 // multiple globs
-files: ["app/css/*.css", "app/**.*.html"]
+files: ["app/css/*.css", "app/**.*.html", "app/js/**/*.js"]
 ```
 
 ###exclude

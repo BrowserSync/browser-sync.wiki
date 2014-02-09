@@ -98,6 +98,19 @@ server: {
 }
 ```
 
+###updateCheck
+* Type: `Boolean`
+* Default: `true`
+
+Browser Sync will check the NPM registry to make sure you're using the latest version.
+You may not want to do this if you're on a slow network, so you can disable it here.
+
+```js
+// Don't check for updates
+updateCheck: true,
+```
+
+
 ###injectChanges
 * Type: `Boolean`
 * Default: `true`
@@ -111,6 +124,18 @@ injectChanges: true,
 
 // Don't try to inject, just do a page refresh
 injectChanges: false,
+```
+
+###reloadDelay
+* Type: `Number`
+* Default: `0`
+
+You can specify a delay between a file being changed & the reload/injection happening in the browser.
+You may be useful if you have other things to do with the file (such as upload to a remote).
+
+```js
+// Wait for 2 seconds before any browsers should try to inject/reload a file.
+reloadDelay: 2000,
 ```
 
 ###debugInfo

@@ -43,7 +43,7 @@ Default: `null`
 
 There's a [full list of available options here](https://github.com/shakyShane/browser-sync/wiki/Options)
 
-####Events
+####Events <small>(requires version 0.5.7 or above)</small>
 The `init` method returns an event emitter which you can use in various ways in your own projects, such as
 retrieving the HTML snippet, grabbing the URL BrowserSync is using, accessing options etc etc.
 

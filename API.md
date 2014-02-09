@@ -41,27 +41,72 @@ Type: `Object`
 
 Default: `null`
 
-There's a [full list of available options here](https://github.com/shakyShane/browser-sync/wiki/Options), but below are just a few common use-cases to get you started.
+There's a [full list of available options here](https://github.com/shakyShane/browser-sync/wiki/Options)
 
-**Static server**
+####Events
+The `init` method returns an event emitter which you can use in various ways in your own projects, such as
+retrieving the HTML snippet, grabbing the URL BrowserSync is using, accessing options etc etc.
+
+**Example 1 - Retrieve the HTML snippet**
+
+You may want to use the HTML snippet in your own app (for example, if you have your own server setup with custom middleware).
 
 ```js
-// Watch CSS files and launch a static-server in the root directory
-browserSync.init(['css/*.css'], {
-	server: {
-		baseDir: './'
-	}
+var browserSync = require("browser-sync");
+var files = "css/*.css";
+var bs = browserSync.init(files, {});
+
+bs.on("init", function (api) {
+    console.log(api.snippet);
 });
 ```
 
-**Proxy**
+**Example 2 - Retrieving the server/proxy url**
+
+You have full access to the internal `options` Object via the `init` event. So to grab the
+ URL used in the Server or Proxy, you could do this
 
 ```js
-// Watch CSS files and use the proxy with your own server.
-browserSync.init(['css/*.css'], {
-	proxy: {
-		host: 'mylocal.dev',
-		port: '8000'
-	}
+var browserSync = require("browser-sync");
+var bs = browserSync.init(null, {});
+
+bs.on("init", function (api) {
+    console.log(api.options.url);
 });
+```
+
+
+**Example 3 - Listening to file-change events**
+
+You might want to be notified when BrowserSync has detected a file-change, you can do that
+by listening to the `file:changed` event.
+
+```js
+var browserSync = require("browser-sync");
+var files = "css/*.css";
+var options = {
+    server: {
+        baseDir: "./"
+    }
+};
+var bs = browserSync.init(files, options);
+
+bs.on("file:changed", function (file) {
+    console.log(file.path);
+});
+```
+
+**Example 4 - Emitting your own file-change events**
+
+If you have your own file-watching technique already in place, you can inform BrowserSync about changes
+ by emitting the `file:changed` event. As an example, the following will inject `core.css` every 5 seconds.
+
+```js
+var browserSync = require("browser-sync");
+var bs = browserSync.init(null, {});
+
+// Inject every 5 seconds
+setInterval(function () {
+    bs.emit("file:changed", {path: "Users/sites/project/css/style.css"});
+}, 5000);
 ```

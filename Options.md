@@ -214,6 +214,19 @@ BrowserSync will open up your default browser everytime you run it. You can over
 open: false
 ```
 
+###startPath
+
+* Type: `String`
+* Default: `null`
+
+If you want to open the browser at a specfic path, you can set it here.
+
+```js
+// Open the first browser window at URL + "/info.php"
+startPath: "/info.php"
+```
+
+
 ###excludedFileTypes
 
 Type: `Array`
@@ -247,6 +260,16 @@ If you're using a pre-processor (like SASS) & you find that the file watching is
 
 ```js
 fileTimeout: 4000 // wait 4 seconds while SASS compiles
+```
+
+###scrollProportionally
+* Type: `Boolean`
+* Default: `true`
+
+Set this to `false` if you'd prefer to have the scroll synced to the top of each viewport instead of proportionally.
+
+```js
+scrollProportionally: false // Sync viewports to TOP position
 ```
 
 ###scrollThrottle

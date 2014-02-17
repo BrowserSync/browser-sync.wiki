@@ -17,3 +17,6 @@ BrowserSync + Task Runners
 We also have Screencasts covering features/setup with different tools/backends.
 
 - [Screencasts](https://github.com/shakyShane/browser-sync/wiki/Screencasts)
+
+
+[Release History](https://github.com/shakyShane/browser-sync/wiki/Release-history)

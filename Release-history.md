@@ -1,5 +1,12 @@
 Release notes for BrowserSync
 
+##0.6.0
+
+* Upgraded [cl-strings](https://github.com/shakyShane/cl-strings) to deal with [#73](https://github.com/shakyShane/browser-sync/issues/73)
+(now uses chalk) - thanks to [@jas](https://github.com/jas)
+* added `.map` to auto-excluded files (deals with chrome automatically requesting .map fils when devtools are open)
+
+
 ##0.5.8
 
 * Upgraded http-proxy to > 1.0 (internal breaking changes).

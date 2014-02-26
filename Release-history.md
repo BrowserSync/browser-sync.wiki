@@ -1,5 +1,11 @@
 Release notes for BrowserSync
 
+##0.6.2
+* **Critical** - Fixed a bug that was introduced in `0.6.1` where modifying response data with both Proxy & Server options would quit after first chunk.
+fixes: [#36](https://github.com/shakyShane/grunt-browser-sync/issues/36) & #87
+* Merged PR #88 to check if the notify option was disabled before trying to displaying it. Thanks to @falzhobel
+* Merged PR #85 to ensure the notify elem can be re-created if an app wipes it out. Thanks to @hugomrdias
+
 ##0.6.1
 
 * Page reloads no longer jump back to the top (scroll position saved in query string) fixes [#80](https://github.com/shakyShane/browser-sync/issues/80).

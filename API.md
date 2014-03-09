@@ -16,8 +16,8 @@ Now use it within your project.
 var browserSync = require('browser-sync');
 ```
 
-##API
-###browserSync.init( filePatterns, options );
+##API - Requires at least version 0.7.0
+###browserSync.init( filePatterns, options, callback );
 
 ####filePatterns
 
@@ -43,9 +43,43 @@ Default: `null`
 
 There's a [full list of available options here](https://github.com/shakyShane/browser-sync/wiki/Options)
 
-####Events <small>(requires version 0.5.7 or above)</small>
-The `init` method returns an event emitter which you can use in various ways in your own projects, such as
-retrieving the HTML snippet, grabbing the URL BrowserSync is using, accessing options etc etc.
+####callback( err, bs )
+
+Type: `Function`
+
+The third param given to `init()` can be a callback function that gives
+you access to the entire BrowserSync Object
+
+```js
+var browserSync = require('browser-sync');
+
+var files = "css/*.css";
+
+var options = {
+  server: {
+      baseDir: "./"
+  }
+};
+
+
+browserSync.init(files, options, function(err, bs){
+
+  // Full access to BrowserSync object here.
+  console.log(bs.api.snippet);
+  console.log(bs.options.url);
+
+  // Full access to event emitter
+  bs.events.on("file:changed", function(data) {
+    // Custom event handling here
+  });
+
+});
+
+```
+
+
+##Events
+
 
 **Example 1 - Retrieve the HTML snippet**
 
@@ -56,7 +90,7 @@ var browserSync = require("browser-sync");
 var files = "css/*.css";
 var bs = browserSync.init(files, {});
 
-bs.on("init", function (api) {
+bs.events.on("init", function (api) {
     console.log(api.snippet);
 });
 ```
@@ -70,7 +104,7 @@ You have full access to the internal `options` Object via the `init` event. So t
 var browserSync = require("browser-sync");
 var bs = browserSync.init(null, {});
 
-bs.on("init", function (api) {
+bs.events.on("init", function (api) {
     console.log(api.options.url);
 });
 ```
@@ -91,7 +125,7 @@ var options = {
 };
 var bs = browserSync.init(files, options);
 
-bs.on("file:changed", function (file) {
+bs.events.on("file:changed", function (file) {
     console.log(file.path);
 });
 ```
@@ -107,6 +141,6 @@ var bs = browserSync.init(null, {});
 
 // Inject every 5 seconds
 setInterval(function () {
-    bs.emit("file:changed", {path: "Users/sites/project/css/style.css"});
+    bs.events.emit("file:changed", {path: "Users/sites/project/css/style.css"});
 }, 5000);
 ```

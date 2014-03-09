@@ -45,30 +45,19 @@ exclude: ["app/css/dist", "app/img/dist"]
 
 
 ###proxy
-* Type: `Object`
-* **Required** property: `host`
-* **Optional** property: `port` (defaults to `80`)
+* Type: `String`
 
-Enter the hostname & port of your **existing** server to use BrowserSync with it.
-
-NOTE: `"localhost"` not supported here, you'll have to configure your server to run on something like `127.0.0.1` or `0.0.0.0` instead.
+Enter your existing server url here. BrowserSync will wrap your vhost with a proxy URL to view your site.
 
 ```js
-// use your existing vhost setup
+// Using a vhost-based url
 proxy: {
     host: "local.dev"
 }
 
-// use your existing vhost setup with a specific port
+// Using a localhost address with a port
 proxy: {
-    host: "local.dev",
-    port: 8001
-}
-
-// use an IP-based host (like the built-in php server for example)
-proxy: {
-    host: "192.168.0.4",
-    port: 8001
+    host: "localhost:8000"
 }
 
 ```
@@ -76,6 +65,7 @@ proxy: {
 ###server
 * Type: `Object`
 * **Required** property: `baseDir`
+* **Optional** property: `middleware`
 * **Optional** property: `index` (defaults to `"index.html"`)
 
 Server should only be used for static HTML, CSS & JS files. It should NOT be used if you have an existing PHP, Wordpress, Rails setup. That's what the proxy above is for.
@@ -84,6 +74,11 @@ Server should only be used for static HTML, CSS & JS files. It should NOT be use
 // Serve files from the app directory
 server: {
     baseDir: "app"
+}
+
+// Multiple base directories
+server: {
+    baseDir: ["app", "dist"]
 }
 
 // Serve files from the app directory, with a specific index filename
@@ -96,20 +91,43 @@ server: {
 server: {
     baseDir: "./"
 }
+
+// Custom Middleware
+server: {
+    baseDir: "./",
+    middleware: function (req, res, next) {
+        console.log("Hi from middleware");
+        next();
+    }
+}
+
+// Multiple custom Middlewares
+server: {
+    baseDir: "./",
+    middleware: [
+        function (req, res, next) {
+            console.log("Hi from first middleware");
+            next();
+        },
+        function (req, res, next) {
+            console.log("Hi from the second middleware");
+            next();
+        }
+    ]
+}
+
 ```
 
-###updateCheck
-* Type: `Boolean`
-* Default: `true`
+###hostnameSuffix
+* Type: `String`
+* Default: `null`
 
-Browser Sync will check the NPM registry to make sure you're using the latest version.
-You may not want to do this if you're on a slow network, so you can disable it here.
+If you need something appending the hostname used by BrowserSync (such as `xip.io`), you can specify it here.
 
-```js
-// Don't check for updates
-updateCheck: true,
 ```
-
+// Append '.xip.io' to the hostname. (eg: http://192.168.0.4.xip.io:3002)
+hostnameSuffix: ".xip.io"
+```
 
 ###injectChanges
 * Type: `Boolean`

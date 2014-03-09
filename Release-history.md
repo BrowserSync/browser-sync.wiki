@@ -1,5 +1,20 @@
 Release notes for BrowserSync
 
+##0.7.0 - includes **breaking changes**
+* `debugInfo: false` will now completely mute all console output. fixes [#97](https://github.com/shakyShane/browser-sync/issues/97)
+* You can now specify [multiple base directories](https://github.com/shakyShane/browser-sync/wiki/options#wiki-server) to serve files from when using the server. fixes [#83](https://github.com/shakyShane/browser-sync/issues/97)
+* Custom middleware can now be added to the [server option](https://github.com/shakyShane/browser-sync/wiki/options#wiki-server). fixes [grunt-browser-sync #11](https://github.com/shakyShane/grunt-browser-sync/issues/11)
+* Added support for services such as [http://xip.io/](http://xip.io/) through the new `hostnameSuffix` [option](https://github.com/shakyShane/browser-sync/wiki/options#wiki-hostnameSuffix).
+* `/client/browser-sync-client.js` now always resolves to the latest installed version of the client script. This help people who save the snippet to file. fixes [#82](https://github.com/shakyShane/browser-sync/issues/82)
+* File watching accuracy for people using ruby + sass is greatly improved (fouc eliminated now :) ).
+* Scroll position now saved as a cookie instead of URL (thanks to [@faergeek](https://github.com/faergeek))
+* Added plugin interface for some of the internals - making it easier to extend/consume BrowserSync.
+* **BREAKING CHANGE** - `proxy` [option simplified](https://github.com/shakyShane/browser-sync/wiki/options#wiki-proxy). It's now as simple as `proxy: "localhost:8000"`
+* **BREAKING CHANGE** - [Command line usage](https://github.com/shakyShane/browser-sync/wiki/Command-line-only) now requires commands to be prefixed with `start`.
+* **BREAKING CHANGE** - `.init()` no longer returns the event emitter directly. See the [API Docs](https://github.com/shakyShane/browser-sync/wiki/api#wiki-api).
+* `.init()` now accepts a callback with full access the BrowserSync Object. See the [API Docs](https://github.com/shakyShane/browser-sync/wiki/api#wiki-api).
+
+
 ##0.6.2
 * **Critical** - Fixed a bug that was introduced in `0.6.1` where modifying response data with both Proxy & Server options would quit after first chunk.
 fixes: [#36](https://github.com/shakyShane/grunt-browser-sync/issues/36) & [#87](https://github.com/shakyShane/browser-sync/pull/87)

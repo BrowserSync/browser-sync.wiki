@@ -90,8 +90,8 @@ var browserSync = require("browser-sync");
 var files = "css/*.css";
 var bs = browserSync.init(files, {});
 
-bs.events.on("init", function (api) {
-    console.log(api.snippet);
+bs.events.on("init", function (config) {
+    console.log(config.api.snippet);
 });
 ```
 

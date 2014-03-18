@@ -1,5 +1,11 @@
 Release notes for BrowserSync
 
+##0.7.2
+* Re-introduced the `--config` option that allows custom paths to config files to be given on the command line. Fixes [#100](https://github.com/shakyShane/browser-sync/issues/100)
+* Added plugin interface for the upcoming [control panel](https://github.com/shakyShane/browser-sync-control-panel), (preview it now
+by visiting `http://<browser-sync-ip>:3001` after BrowserSync has started.
+* Increased `z-index` value of notify Element. Fixes [#2](https://github.com/shakyShane/browser-sync-client/pull/2). Thanks to [@hugomrdias](https://github.com/hugomrdias)
+
 ##0.7.0 - includes **breaking changes**
 * `debugInfo: false` will now completely mute all console output. fixes [#97](https://github.com/shakyShane/browser-sync/issues/97)
 * You can now specify [multiple base directories](https://github.com/shakyShane/browser-sync/wiki/options#wiki-server) to serve files from when using the server. fixes [#83](https://github.com/shakyShane/browser-sync/issues/97)

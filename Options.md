@@ -57,7 +57,8 @@ proxy: {
 
 // Using a localhost address with a port
 proxy: {
-    host: "localhost:8000"
+    host: "localhost",
+    port: 8888
 }
 
 ```

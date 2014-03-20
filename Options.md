@@ -50,6 +50,16 @@ exclude: ["app/css/dist", "app/img/dist"]
 Enter your existing server url here. BrowserSync will wrap your vhost with a proxy URL to view your site.
 
 ```js
+
+// For BrowserSync versions above 0.7.0
+// Using a vhost-based url
+proxy: "local.dev"
+
+// Using a localhost address with a port
+proxy: "localhost:8888"
+
+
+// For BrowserSync versions below 0.7.0
 // Using a vhost-based url
 proxy: {
     host: "local.dev"

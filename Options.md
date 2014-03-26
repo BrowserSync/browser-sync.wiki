@@ -58,6 +58,8 @@ proxy: "local.dev"
 // Using a localhost address with a port
 proxy: "localhost:8888"
 
+// Using localhost sub directories
+proxy: "localhost/site1"
 
 // For BrowserSync versions below 0.7.0
 // Using a vhost-based url
@@ -77,6 +79,7 @@ proxy: {
 * Type: `Object`
 * **Required** property: `baseDir`
 * **Optional** property: `middleware`
+* **Optional** Property: `directory` (default: false)
 * **Optional** property: `index` (defaults to `"index.html"`)
 
 Server should only be used for static HTML, CSS & JS files. It should NOT be used if you have an existing PHP, Wordpress, Rails setup. That's what the proxy above is for.
@@ -85,6 +88,12 @@ Server should only be used for static HTML, CSS & JS files. It should NOT be use
 // Serve files from the app directory
 server: {
     baseDir: "app"
+}
+
+// Serve files from the app directory with directory listing
+server: {
+    baseDir: "app",
+    directory: true
 }
 
 // Multiple base directories

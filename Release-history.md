@@ -1,5 +1,10 @@
 Release notes for BrowserSync
 
+##0.7.3
+* Added directory-listing middleware option to the built-in server. fixes [#106](https://github.com/shakyShane/browser-sync/issues/106)
+* Reverted to a pre 0.9 release of socket.io to cure install issues. fixes [#75](https://github.com/shakyShane/browser-sync/issues/75)
+* Added support for sub directories with the proxy. Useful for localhost setup eg: `proxy: "localhost/site1"`. fixes [#91](https://github.com/shakyShane/browser-sync/issues/91)
+
 ##0.7.2
 * Re-introduced the `--config` option that allows custom paths to config files to be given on the command line. Fixes [#100](https://github.com/shakyShane/browser-sync/issues/100)
 * Added plugin interface for the upcoming [control panel](https://github.com/shakyShane/browser-sync-control-panel), (preview it now

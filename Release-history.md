@@ -1,7 +1,7 @@
 Release notes for BrowserSync
 
 ##0.7.4
-* Added `logConnections` option to allow the `Browser Connected` messages to be muted.
+* Added `logConnections` [option](https://github.com/shakyShane/browser-sync/wiki/options#logConnections) to allow the `Browser Connected` messages to be muted.
 * Reverted a scroll PR on the client-side code that turned out to be a broken implementation.
 * CLI now shows the help page if `start` or `init` commands are omitted
 * Added minified/gzipped Socket.io client-side code.

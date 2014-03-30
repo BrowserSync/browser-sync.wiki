@@ -176,6 +176,17 @@ You may be useful if you have other things to do with the file (such as upload t
 reloadDelay: 2000,
 ```
 
+###logConnections
+* Type: `Boolean`
+* Default: `true`
+
+The connection messages can quickly fill up your terminal window, switch them off if you like.
+
+```
+// Don't log connections
+logConnections: false
+```
+
 ###debugInfo
 * Type: `Boolean`
 * Default: `true`

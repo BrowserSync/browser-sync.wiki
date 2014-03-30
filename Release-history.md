@@ -1,5 +1,12 @@
 Release notes for BrowserSync
 
+##0.7.4
+* Added `logConnections` option to allow the `Browser Connected` messages to be muted.
+* Reverted a scroll PR on the client-side code that turned out to be a broken implementation.
+* CLI now shows the help page if `start` or `init` commands are omitted
+* Added minified/gzipped Socket.io client-side code.
+* Added minified BrowserSync client-side code.
+
 ##0.7.3
 * Added directory-listing middleware option to the built-in server. fixes [#106](https://github.com/shakyShane/browser-sync/issues/106)
 * Reverted to a pre 0.9 release of socket.io to cure install issues. fixes [#75](https://github.com/shakyShane/browser-sync/issues/75)

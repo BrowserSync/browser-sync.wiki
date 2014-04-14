@@ -1,5 +1,14 @@
 Release notes for BrowserSync
 
+##0.8.0
+* Added debounce option [option](https://github.com/shakyShane/browser-sync/wiki/options#debounce). Fixes [#134](https://github.com/shakyShane/browser-sync/issues/134). Thanks to [@CWSpear](https://github.com/CWSpear)
+* Form Sync no longer needs ID's on elements. Fixes [#60](https://github.com/shakyShane/browser-sync/issues/60)
+* Fixed problem with redirects in proxy mode - thanks to [@marek-saji](https://github.com/marek-saji)
+* Added public `reload` method to improve [GulpJS integration](https://github.com/shakyShane/gulp-browser-sync)
+* Added `scss` to auto-ignored files. Fixes [grunt-browser-sync/issues/47](https://github.com/shakyShane/grunt-browser-sync/issues/47)
+* [Client script](https://github.com/shakyShane/browser-sync-client) completely re-written to use Browserify for build.
+* `links` option in ghostMode renamed to `location` for consistency & disabled by default (as it's the number 1 cause of problems at the moment)
+
 ##0.7.4
 * Added `logConnections` [option](https://github.com/shakyShane/browser-sync/wiki/options#logConnections) to allow the `Browser Connected` messages to be muted.
 * Reverted a scroll PR on the client-side code that turned out to be a broken implementation.

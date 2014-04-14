@@ -213,7 +213,7 @@ host: "192.168.1.1"
 * Type: `Object`
 * Defaults:
 	- `clicks: true`
-    - `links: true`
+    - `location: false`
     - `forms: true`
     - `scroll: true`
 
@@ -221,7 +221,7 @@ host: "192.168.1.1"
 // Here you can disable/enable each feature individually
 ghostMode: {
     clicks: true,
-    links: true,
+    location: true,
     forms: true,
     scroll: false
 }
@@ -301,14 +301,16 @@ some workflows (like this one: http://www.youtube.com/watch?v=4r6yhimSmZg) may w
 timestamps: false
 ```
 
-###fileTimeout
+###debounce
 * Type: `Number`
-* Default: `1000`
+* Default: `0`
 
-If you're using a pre-processor (like SASS) & you find that the file watching is erratic, you can increase the amount of time to wait after a file changed here. (only change this if you experience a problem, it will probably work just fine)
+You can specify a timeout for `browser-sync` to wait until files stop changing to trigger the change event.
+Useful for when you have a large number of files that may change all at once, all but one causing an unecessary trigger to the change event to reload the browser.
 
 ```js
-fileTimeout: 4000 // wait 4 seconds while SASS compiles
+// Wait for 0.2 seconds since the last file changed to actually reload the browser
+debounce: 200,
 ```
 
 ###scrollProportionally

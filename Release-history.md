@@ -1,5 +1,10 @@
 Release notes for BrowserSync
 
+##0.8.1
+* Fixed a bug that stopped CSS being loaded into latest Firefox, fixes [#142](https://github.com/shakyShane/browser-sync/issues/142)
+* Improved hostname rewriting in proxy request modifications, fixes [#138](https://github.com/shakyShane/browser-sync/issues/138)
+* Now allows form-syncing to be [set selectively](https://github.com/shakyShane/browser-sync/blob/master/lib/default-config.js#L12-L15)
+
 ##0.8.0
 * Added debounce option [option](https://github.com/shakyShane/browser-sync/wiki/options#debounce). Fixes [#134](https://github.com/shakyShane/browser-sync/issues/134). Thanks to [@CWSpear](https://github.com/CWSpear)
 * Form Sync no longer needs ID's on elements. Fixes [#60](https://github.com/shakyShane/browser-sync/issues/60)

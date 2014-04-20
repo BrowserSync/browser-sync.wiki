@@ -1,5 +1,5 @@
 Whilst BrowserSync can be used directly from the Command-line - you will probably want to configure
-each of your projects separately. You can acheive this by having a different `bs-config.js` file in the
+each of your projects separately. You can achieve this by having a different `bs-config.js` file in the
 root of each one.
 
 ###Step 1

@@ -5,6 +5,7 @@ Release notes for BrowserSync
 * Added `browser` [option](https://github.com/shakyShane/browser-sync/wiki/options#browser) to allow user to specify which browser/browsers are auto-opened.
 * INTERNAL - Added `local` & remote urls in the options
 * Changed console output to better explain 'local' and 'remotes'
+* added `--xip` option to the command line to allow `127.0.0.1.xip.io` urls (for things like typekit)
 
 
 ##0.8.1

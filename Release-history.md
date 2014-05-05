@@ -1,5 +1,12 @@
 Release notes for BrowserSync
 
+##0.9.1
+* Changed the snippet to work in more situations fixes [#146](https://github.com/shakyShane/browser-sync/issues/146)
+* Added `browser` [option](https://github.com/shakyShane/browser-sync/wiki/options#browser) to allow user to specify which browser/browsers are auto-opened.
+* INTERNAL - Added `local` & remote urls in the options
+* Changed console output to better explain 'local' and 'remotes'
+
+
 ##0.8.1
 * Fixed a bug that stopped CSS being loaded into latest Firefox, fixes [#142](https://github.com/shakyShane/browser-sync/issues/142)
 * Improved hostname rewriting in proxy request modifications, fixes [#138](https://github.com/shakyShane/browser-sync/issues/138)

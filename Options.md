@@ -138,6 +138,22 @@ server: {
 
 ```
 
+
+###browser
+* Type: `String|Array`
+* Default: `default`
+
+If you allow BrowserSync to open the site for you, it will simply use your default browser, override that here.
+(note: names may be platform specific - experiment)
+
+```
+// Open the site in Chrome
+browser: "google chrome"
+
+// Open the site in Chrome & Firefox
+browser: ["google chrome", "firefox"]
+```
+
 ###hostnameSuffix
 * Type: `String`
 * Default: `null`

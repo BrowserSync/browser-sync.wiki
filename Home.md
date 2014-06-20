@@ -6,7 +6,8 @@ Welcome to the BrowserSync wiki!
 
 Options & API
 
-- [Options](https://github.com/shakyShane/browser-sync/wiki/options)
+- [Options](https://github.com/shakyShane/browser-sync/wiki/options-1.0) (1.0.0 & above)
+- [Options](https://github.com/shakyShane/browser-sync/wiki/options) (pre 1.0.0)
 - [API](https://github.com/shakyShane/browser-sync/wiki/api)
 
 BrowserSync + Task Runners
@@ -18,5 +19,6 @@ We also have Screencasts covering features/setup with different tools/backends.
 
 - [Screencasts](https://github.com/shakyShane/browser-sync/wiki/Screencasts)
 
+Release History
 
 [Release History](https://github.com/shakyShane/browser-sync/wiki/Release-history)

@@ -166,7 +166,7 @@ This is important because certain features (such as Tunnel, or XIP.IO) require a
 online: true
 
 // Will not attempt to determine your network status, assumes you're OFFLINE
-online: true
+online: false
 ```
 
 ```

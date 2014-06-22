@@ -1,15 +1,17 @@
 Release notes for BrowserSync
 
 ##1.1.0 major release
-* Now requires only a single port to run with all features.
+* Now requires only a [single port](https://github.com/shakyShane/browser-sync/wiki/options-1.0#port) to run with all features.
 * Browser Stack support added. Just use either the `localhost` or external IP provided by BrowserSync and all features will work.
-* Public URL support added. The `tunnel` option will setup a secure `localtunnel.me` connection for viewing your site.
+* [Public URL](https://github.com/shakyShane/browser-sync/wiki/options-1.0#tunnel) support added. The `tunnel` option will setup a secure `localtunnel.me` connection for viewing your site.
 * GulpJS support improved.
 * Command-line usage improved.
 * Console output reduced.
-* `logLevel` option allows greater control over console output
+* `logLevel` [option](https://github.com/shakyShane/browser-sync/wiki/options-1.0#loglevel) allows greater control over console output
 * Client-side bug fixes to stop devices 'going crazy' sometimes (events were being duplicated).
 * Event management introduced that ensures only 1 devices is ever deemed an 'emitter' - making scroll sync much more reliable.
+
+
 
 
 ##0.9.1

@@ -1,5 +1,12 @@
 Release notes for BrowserSync
 
+##1.2.1
+* Added `.exit()` [method](http://www.browsersync.io/docs/api/#api-exit) for stopping servers, sockets, file-watchers and process.
+* Added `server.routes` [option](http://www.browsersync.io/docs/options/#option-server) to simplify the common use-case `app.use("/path", connect.static("/new-path"));`
+* Exposed the `connect` module & the `app` object to allow additional custom middlewares etc. Accessed through `instance.app` & `instance.connect` 
+* Simplified Plugin & Hooks interfaces - examples, docs & official plugins coming soon.
+* Added Windows CI build
+
 ##1.1.0 major release
 * Now requires only a [single port](https://github.com/shakyShane/browser-sync/wiki/options-1.0#port) to run with all features.
 * Browser Stack support added. Just use either the `localhost` or external IP provided by BrowserSync and all features will work.
@@ -10,8 +17,6 @@ Release notes for BrowserSync
 * `logLevel` [option](https://github.com/shakyShane/browser-sync/wiki/options-1.0#loglevel) allows greater control over console output
 * Client-side bug fixes to stop devices 'going crazy' sometimes (events were being duplicated).
 * Event management introduced that ensures only 1 devices is ever deemed an 'emitter' - making scroll sync much more reliable.
-
-
 
 
 ##0.9.1

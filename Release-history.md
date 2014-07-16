@@ -1,7 +1,7 @@
 Release notes for BrowserSync
 
 ##1.3.0
-* Added `https` [option](http://www.browsersync.io/docs/options/#https) to allow localhost development with SSL. Thanks to [@PaulKinlan](https://github.com/PaulKinlan) (only available for the built-in server for now. Proxy & Tunnel support coming soon) 
+* Added `https` [option](http://www.browsersync.io/docs/options/#option-https) to allow localhost development with SSL. Thanks to [@PaulKinlan](https://github.com/PaulKinlan) (only available for the built-in server for now. Proxy & Tunnel support coming soon) 
 * Added namespaces to `files` option - used internally & by plugins.
 * Better [Notify element](https://github.com/shakyShane/browser-sync-client/commit/5848a6def4fa04eed585b04cc3753c9d5394cff5) in the browser. Now uses `position:fixed` and does not modify the `<html>` element.
 * [API method](http://www.browsersync.io/docs/api/#notify) `.notify()` now accepts a timeout for specifying how long the browser will show it.

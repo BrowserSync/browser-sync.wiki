@@ -1,13 +1,13 @@
 Release notes for BrowserSync
 
 ##1.3.0
-* Added `https` [option](http://www.browsersync.io/docs/options/#https) to allow localhost development with SSL. Thanks to @PaulKinlan (only available for the built-in server for now. Proxy & Tunnel support coming soon) 
+* Added `https` [option](http://www.browsersync.io/docs/options/#https) to allow localhost development with SSL. Thanks to [@PaulKinlan](https://github.com/PaulKinlan) (only available for the built-in server for now. Proxy & Tunnel support coming soon) 
 * Added namespaces to `files` option - used internally & by plugins.
 * Better [Notify element](https://github.com/shakyShane/browser-sync-client/commit/5848a6def4fa04eed585b04cc3753c9d5394cff5) in the browser. Now uses `position:fixed` and does not modify the `<html>` element.
 * [API method](http://www.browsersync.io/docs/api/#notify) `.notify()` now accepts a timeout for specifying how long the browser will show it.
-* Now uses an [updated middleware](https://github.com/shakyShane/resp-modifier/pull/1) for adding script tags which fixes file corruption on binaries - thanks to @OverZealous
+* Now uses an [updated middleware](https://github.com/shakyShane/resp-modifier/pull/1) for adding script tags which fixes file corruption on binaries - thanks to [@OverZealous](https://github.com/OverZealous)
 * [Fixed a bug](https://github.com/shakyShane/browser-sync/commit/3102ba8c28e90bf25006a89f7127571cece8d7c7) that caused an error with `browser-sync init`
-* Added `watchOptions` [option](http://www.browsersync.io/docs/options/#watchOptions) that allows configuration to be passed along to Gaze (such as `debounceDelay`, etc) - thanks to @mbranch
+* Added `watchOptions` [option](http://www.browsersync.io/docs/options/#watchOptions) that allows configuration to be passed along to Gaze (such as `debounceDelay`, etc) - thanks to [@mbranch](https://github.com/mbranch)
 * Changed the `open` [option](http://www.browsersync.io/docs/options/#open) - users can now choose whether to auto open localhost/external/tunnel url automatically 
 * Removed `debounce` option as it's now handled directly via Gaze.
 

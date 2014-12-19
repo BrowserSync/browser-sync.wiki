@@ -1,4 +1,4 @@
-Release notes for BrowserSync
+## NOTE: No longer updated, please see the auto-generated changelog https://github.com/shakyShane/browser-sync/blob/master/CHANGELOG.md
 
 ##1.3.0
 * Added `https` [option](http://www.browsersync.io/docs/options/#option-https) to allow localhost development with SSL. Thanks to [@PaulKinlan](https://github.com/PaulKinlan) (only available for the built-in server for now. Proxy & Tunnel support coming soon) 

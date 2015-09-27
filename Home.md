@@ -7,6 +7,7 @@ Options & API
 
 - [Options](http://www.browsersync.io/docs/options/) (1.0.0 & above)
 - [API](http://www.browsersync.io/docs/api/)
+- [SPA support](https://github.com/BrowserSync/browser-sync/wiki/Browsersync-for-SPA)
 
 BrowserSync + Task Runners
 

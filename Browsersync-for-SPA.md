@@ -1,7 +1,8 @@
 In order to support Single Page Applications Browsersync can be used with `connect-history-api-fallback` module as middleware.
 
 See example below:
-```
+
+```js
 historyApiFallback = require('connect-history-api-fallback')
 
 server: {

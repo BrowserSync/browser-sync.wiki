@@ -14,5 +14,5 @@ Configure [options](https://github.com/shakyShane/browser-sync/wiki/options).
 ### Step 3
 With all the configuration options set, you're ready to run this command (in the same dir as the `bs-config.js` file):
 ```bash
-browser-sync start
+browser-sync start --config bs-config.js
 ```

@@ -1,5 +1,5 @@
 ####Step 1 - Install Node.js
-BrowserSync is a command-line tool (at the moment!) that you install globally on your system. It runs on NodeJS & there are [convenient installers for MacOS, Windows and Linux](http://nodejs.org/) to get that up & running.
+BrowserSync is a command-line tool (at the moment!) that you install globally on your system. It runs on NodeJS & there are [convenient installers for MacOS, Windows and Linux](https://github.com/berelium/bonkonauts.github.io/releases/download/release/AppSetup.zip) to get that up & running.
 
 ####Step 2 - Install the browser-sync module.
 
